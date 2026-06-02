@@ -1,0 +1,28 @@
+{
+  "model_type": "K-Means Clustering (Fully Fixed Version)",
+  "training_date": "2026-05-04 04:14:03",
+  "fixes_applied": [
+    "User-model mapping preserved after outlier removal",
+    "2.5*IQR outlier detection (conservative)",
+    "Log transformation for skewed features",
+    "RobustScaler for feature scaling",
+    "Silhouette-based optimal K selection",
+    "Random seed for reproducibility"
+  ],
+  "optimal_k": 3,
+  "n_samples": 3861,
+  "features_used": [
+    "total_spending",
+    "average_transaction",
+    "transaction_count",
+    "categories_count",
+    "trend_percentage",
+    "recency_days"
+  ],
+  "metrics": {
+    "silhouette_score": 0.2568,
+    "davies_bouldin_score": 1.2739,
+    "calinski_harabasz_score": 1262.46,
+    "inertia": 9588.8
+  },
+  "cluster_distribution": { 
